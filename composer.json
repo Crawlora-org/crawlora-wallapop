@@ -1,6 +1,6 @@
 {
   "name": "crawlora/wallapop",
-  "description": "Crawlora Wallapop API client with 5 endpoints for public listing search, categories, filters, and item details",
+  "description": "PHP client for Crawlora's hosted Wallapop API. Access public listing search, categories, filters, and item details.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -39,6 +39,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wallapop-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-wallapop",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wallapop-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-wallapop/blob/main/php/README.md"
   }
 }
