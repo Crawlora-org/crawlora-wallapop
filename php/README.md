@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted Wallapop API at `https://api.crawlora.net/api/v1`. It exposes 5 endpoints covering public listing search, categories, filters, and item details. It does not call or scrape Wallapop directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wallapop-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wallapop-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wallapop-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wallapop-php-pricing)
+
 ## Install
 
 ```sh
